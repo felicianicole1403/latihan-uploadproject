@@ -1,0 +1,23 @@
+body {
+    background-color: #a3b6f3;
+    text-align: center;
+}
+h3 {
+    text-align: center;
+    color: #15004B;
+}
+td {
+    color: #15004B;
+}
+a{
+    color: rgb(164, 17, 17)
+}
+fieldset{
+    border-color: rgb(255, 255, 255);
+}
+.form-container {
+    width: 330px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+}
